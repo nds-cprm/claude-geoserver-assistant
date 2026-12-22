@@ -1,0 +1,10 @@
+{
+  "name": "geoserver-assistant",
+  "version": "0.1.0",
+  "description": "Helps deploy, upgrade, configure, style, secure, tune, debug and contribute to GeoServer 2.27, 2.28 and 3.x: REST API, data directory, SLD/CSS/YSLD, GeoFence and ACL, GeoWebCache, source architecture and upstream pull requests.",
+  "author": {
+    "name": "Carlos Eduardo Mota"
+  },
+  "license": "GPL-3.0-or-later",
+  "keywords": ["geoserver", "gis", "sdi", "ogc", "wms", "wfs", "sld", "geowebcache", "geofence", "osgeo"]
+}
