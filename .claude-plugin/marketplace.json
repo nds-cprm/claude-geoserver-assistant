@@ -1,0 +1,12 @@
+{
+  "name": "nds-cprm-geoserver",
+  "description": "Plugin geoserver-assistant para Claude",
+  "owner": { "name": "Carlos Eduardo Mota" },
+  "plugins": [
+    {
+      "name": "geoserver-assistant",
+      "source": "./geoserver-assistant",
+      "description": "Skills e subagentes para GeoServer"
+    }
+  ]
+}
